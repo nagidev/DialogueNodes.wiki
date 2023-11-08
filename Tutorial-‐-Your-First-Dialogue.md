@@ -9,4 +9,4 @@ In this section we'll go through the steps of creating your dialogue data, which
 
 You can learn more about the Dialogue Nodes editor [here](https://github.com/nagidev/DialogueNodes/wiki).
 
-*WIP: This tutorial is still being worked on. Please bear with me as I update them (Actually I just found a bug lol! Gonna fix it asap, brb xoxo).
+*WIP: This tutorial is still being worked on. Please bear with me as I update them (Actually I just found a bug lol! Gonna fix it asap, brb xoxo).*
